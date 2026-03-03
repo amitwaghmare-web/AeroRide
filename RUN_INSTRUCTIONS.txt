@@ -1,0 +1,35 @@
+# How to Run SmartRideShare Backend
+
+Since we are setting this up without a global Maven installation, please follow these steps carefully in VS Code:
+
+1.  **Open the Backend Folder**:
+    - Ensure you have the `backend` folder open in your VS Code workspace.
+    - Path: `c:\Users\iiits\Desktop\SmartRideShare\backend`
+
+2.  **Wait for Java Extension**:
+    - Watch the bottom status bar or the "Java Projects" view in the Side Bar.
+    - Wait until you see "Importing Maven project" finish. This might take a minute.
+
+3.  **Run the Application**:
+    - Open the file: `src/main/java/com/smartrideshare/backend/BackendApplication.java`.
+    - You should see "Run | Debug" buttons appear directly above the `public static void main` line.
+    - Click **Run**.
+
+4.  **Check Output**:
+    - The "Terminal" or "Debug Console" panel should open at the bottom.
+    - Look for the Spring Boot logo and "Started BackendApplication in X seconds".
+
+## Troubleshooting
+
+- **If you don't see "Run | Debug"**:
+    - The Java extension might still be initializing.
+    - Try closing and reopening VS Code.
+    - Ensure your `pom.xml` file is valid (I have created it for you).
+
+- **"Module not found" or Import errors**:
+    - Right-click on `pom.xml` -> "Update Project" or "Reload Project".
+    - Check the "Maven" view in the Side Bar to ensure dependencies are loaded.
+
+- **Database Error**:
+    - Make sure your MySQL server is running.
+    - Verify credentials in `src/main/resources/application.properties`.
